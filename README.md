@@ -42,6 +42,8 @@ After the alert is triggered, the Shuffle Workflow begins:
    
   When this action starts, 2 frontend URLs are generated and passed to a later Email action the detects when the user clicks either link. These URLs as well as the passed User ID, Time of the event, Source IP Address, and Alert Name are used to contruct an email to our SOC Analyst email account. The email body consists of the revelant event field values, a link to Disable the victim user's account, and a link to Ignore the alert and take no further action.
   
+  (Note: This subflow was created to bypass documented issues of the Email option in the User Input action)
+  
 4. Active Directory Disable
 
   If the analyst chooses to disable the account, this action Authenticates with our Domain Controller and disables the account of the victim.
