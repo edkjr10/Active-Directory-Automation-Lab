@@ -76,6 +76,7 @@ After the alert is triggered, the Shuffle Workflow begins:
   After the account is disabled, another post is made in the #alerts Slack channel to notify our SOC that the account has been disable due to being involved in the triggered alert.
 
 <h2>Demonstration</h2>
-
+Here is a video of the project in action:
+https://youtu.be/oFGjJjPKbIE
 
 
